@@ -1,0 +1,4 @@
+#Ignore enviroment variables in .env to get pushed & keep secret
+.env
+# Ignore node dependencies
+node_modules/
